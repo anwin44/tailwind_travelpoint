@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoyageVista</title>
+    <!-- tailwind css -->
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Gravitas+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=Mozilla+Text:wght@200..700&family=Orbitron:wght@400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<style>
+    *{
+        font-family: "Mozilla Headline", sans-serif;
+        @keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-scroll {
+  display: flex;
+  animation: scroll 20s linear infinite;
+  width: max-content;
+}
+    }
+</style>
+     <!-- favicon -->
+        <link rel="icon" type="img/png" href="https://www.freeiconspng.com/uploads/travel-icon-png-25.jpg">
+     <!-- fontawesome -->
+</head>
+<body>
+    <!-- navbar -->
+    
+
+<nav class="bg-white dark:bg-blue-500 fixed w-full z-20 top-0 start-0 border-b border-blue-200 dark:border-blue-400">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+  <a href="" class="flex items-center space-x-3 rtl:space-x-reverse">
+      <img src="" class="h-8" alt="">
+      <span class="self-center text-4xl font-semibold whitespace-nowrap dark:text-white">VoyageVista</span>
+  </a>
+  <div class="flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+      <button type="button" class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-4 py-2 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Get started</button>
+      <button data-collapse-toggle="navbar-sticky" type="button" class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600" aria-controls="navbar-sticky" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 1h15M1 7h15M1 13h15"/>
+        </svg>
+    </button>
+  </div>
+  <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-sticky">
+    <ul class="flex flex-col p-4 md:p-0 mt-4 font-medium border rounded-lg md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0 md:">
+      <li>
+        <a href="#" class="block py-2 px-3 text-white-900 rounded-sm hover:bg-gray-700 md:hover:bg-transparent md:hover:text-red-500 md:p-0 md:dark:hover:text-red-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700" aria-current="page">Home</a>
+      </li>
+      <li>
+        <a href="#" class="block py-2 px-3 text-white-900 rounded-sm hover:bg-gray-700 md:hover:bg-transparent md:hover:text-red-500 md:p-0 md:dark:hover:text-red-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">About</a>
+      </li>
+      <li>
+        <a href="#" class="block py-2 px-3 text-white-900 rounded-sm hover:bg-gray-700 md:hover:bg-transparent md:hover:text-red-500 md:p-0 md:dark:hover:text-red-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Services</a>
+      </li>
+      <li>
+        <a href="#" class="block py-2 px-3 text-white-900 rounded-sm hover:bg-gray-700 md:hover:bg-transparent md:hover:text-red-500 md:p-0 md:dark:hover:text-red-500 dark:text-white dark:hover:bg-gray-700 dark:hover:text-white md:dark:hover:bg-transparent dark:border-gray-700">Contact</a>
+      </li>
+    </ul>
+  </div>
+  </div>
+</nav>
+
+    <!-- banner -->
+    <div class="bg-[url(https://wallpaperaccess.com/full/373636.jpg)] h h-screen bg-center bg-cover bg-fixed p-60">
+        <div class="">
+            <h1 class="text-6xl font-extrabold text-blue-50">Discover the World’s Most Beautiful Destinations</h1>
+            <h1 class="text-3xl font-extrabold text-blue-50">From tropical escapes to cultural adventures, your dream journey begins here</h1><br>
+            
+           <button type="button" class="text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">BOOK NOW</button>
+           <button type="button" class="text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">EXPLORE MORE</button>
+           
+
+
+        </div>
+
+    </div>
+    <!-- about -->
+    <section>
+        <h1  class="text-4xl font-extrabold text-blue-80 text-center my-15">About us</h1>
+    </section>
+    <div class="flex">
+        <div class="w-1/2">
+            <h2 class="text-4xl font-medium text-blue-500 text-center">VoyageVista</h2>
+            <p class="text-2xl font-semibold italic my-10 mx-20">At VoyageVista, we believe travel is more than just reaching a destination — it’s about the journey, the stories, and the memories you create along the way. Our goal is to inspire explorers, adventurers, and dreamers by showcasing the world’s most breathtaking places. From tropical beaches and cultural escapes to mountain adventures and city getaways, we bring you closer to the experiences you’ve always dreamed of. Wherever you wish to go, your next adventure starts here.</p>
+        </div>
+        <div class="w-1/2">
+            <div class="flex">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.RAHFvPv85KIQ84-yUhbgPAHaDh?pid=Api&P=0&h=180" width="350px" height="300px" alt="">
+            <img class="px-5" src="https://www.shutterstock.com/image-photo/tour-packages-concept-collage-travel-260nw-641820484.jpg" width="350px" height="300px" alt="">
+            </div>
+            <div class="flex py-10">
+               <img src="http://www.travelintelligence.net/wp-content/uploads/2020/09/tour-1180673_1280.jpg" width="350px" height="300px" alt="">
+               <img class="px-5" src="https://cdn.sandals.com/sandals/v12/images/general/groups/home/groups-top-image.jpg" width="350px" height="300px" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- content -->
+        <section>
+            <h1 class="text-4xl font-extrabold text-blue-80 text-center my-15">Top Attractions</h1>
+        </section>
+
+    <!-- info -->
+        <div class="">
+          <h1 class="text-4xl font-extrabold text-blue-500 text-center my-15 mx-15">1.Bali</h1>
+          <div class="flex">
+
+          <img class="mx-10" src="https://www.hdwallpapers.in/download/temple_in_water_with_reflection_bali_indonesia_pura_ulun_danu_bratan_during_sunset_hd_travel-1920x1080.jpg" width="400px" height="200px" alt="">
+          <p class="p-10">"Bali, the Island of Gods, is a tropical paradise filled with golden beaches, lush rice terraces, and ancient temples. From serene yoga retreats to vibrant nightlife in Seminyak, Bali offers the perfect balance of relaxation, culture, and adventure."<br><br>
+            <button type="button" class="text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">See More</button>
+          </p></div>
+        </div>
+        <div class="">
+          <h1 class="text-4xl font-extrabold text-blue-500 text-center my-15 mx-15">2.Switzerland</h1>
+          <div class="flex">
+
+          <img class="mx-10" src="https://wallpaperbat.com/img/184550-luzern-switzerland-mountain-pilatus-4k-ultra-hd-tv-wallpaper.jpg" width="400px" height="200px" alt="">
+          <p class="p-10">"Switzerland is a land of breathtaking alpine beauty, where snow-capped peaks, crystal-clear lakes, and charming villages await. Whether it’s skiing in the Swiss Alps, riding scenic trains, or tasting world-famous chocolates, Switzerland is an all-season wonderland."<br><br>
+            <button type="button" class="text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">See More</button>
+          </p></div>
+        </div>
+        <div class="">
+          <h1 class="text-4xl font-extrabold text-blue-500 text-center my-15 mx-15">3.Paris, France</h1>
+          <div class="flex">
+
+          <img class="mx-10" src="https://wallpaperaccess.com/full/1192125.jpg" width="400px" height="200px" alt="">
+          <p class="p-10">"The City of Light, Paris, is a timeless destination of romance, art, and culture. From the iconic Eiffel Tower and Louvre Museum to cozy cafés and charming streets, Paris enchants visitors with its elegance and unforgettable charm."<br><br>
+            <button type="button" class="text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">See More</button>
+          </p></div>
+        </div>
+        <div class="">
+          <h1 class="text-4xl font-extrabold text-blue-500 text-center my-15 mx-15">4.Maldives</h1>
+          <div class="flex">
+
+          <img class="mx-10" src="https://wallpapercave.com/wp/wp4088744.jpg" width="400px" height="200px" alt="">
+          <p class="p-10">"The Maldives is a tropical paradise of white sandy beaches, turquoise waters, and overwater villas. Perfect for honeymoons and relaxation, it offers world-class diving, coral reefs, and unmatched luxury in the heart of the Indian Ocean."<br><br>
+            <button type="button" class="text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2">See More</button>
+          </p></div>
+        </div>
+        <!-- package details -->
+           <section>
+            <h1 class="text-4xl font-extrabold text-blue-80 text-center my-15">Package Details</h1>
+        </section>
+        
+<div class="flex mx-20">
+<div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 p-10 mx-10">
+    <a href="#">
+        <img class="rounded-t-lg" src="https://rare-gallery.com/mocahbig/470124-Sun-clouds-sky-mountains-lake-water-ripples-Asian-architecture.jpg" alt="" />
+    </a>
+    <div class="p-5">
+        <a href="#">
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Bali Package</h5>
+        </a>
+        <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Beach Escape (5 Days – $499)
+Enjoy Bali’s golden beaches, water sports, and vibrant nightlife with daily breakfast included.
+
+Cultural Journey (7 Days – $699)
+Explore temples, rice terraces, and traditional villages while experiencing authentic Balinese culture.
+
+Adventure Trek (6 Days – $599)
+A mix of jungle trekking, waterfalls, and volcano hikes for thrill seekers.</p>
+        <a href="#" class="inline-flex items-center px-3 py-2 text-sm font-medium text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
+            Book Now
+             <svg class="rtl:rotate-180 w-3.5 h-3.5 ms-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 5h12m0 0L9 1m4 4L9 9"/>
+            </svg>
+        </a>
+    </div>
+</div>
+<div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 p-10 mx-10">
+    <a href="#">
+        <img class="rounded-t-lg" src="https://wallpaperaccess.com/full/3204273.jpg" alt="" />
+    </a>
+    <div class="p-5">
+        <a href="#">
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Switzerland Package</h5>
+        </a>
+        <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Alpine Explorer (6 Days – $899)
+Discover the Swiss Alps with scenic train rides, mountain tours, and lakeside stays.
+
+Romantic Getaway (5 Days – $799)
+Perfect for couples with charming villages, lake cruises, and cozy Swiss chalets.
+
+Winter Wonderland (7 Days – $999)
+Skiing, snowboarding, and snowy adventures in iconic Swiss resorts.</p>
+        <a href="#" class="inline-flex items-center px-3 py-2 text-sm font-medium text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
+            Book Now
+             <svg class="rtl:rotate-180 w-3.5 h-3.5 ms-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 5h12m0 0L9 1m4 4L9 9"/>
+            </svg>
+        </a>
+    </div>
+</div>
+<div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow-sm dark:bg-gray-800 dark:border-gray-700 p-10 mx-10">
+    <a href="#">
+        <img class="rounded-t-lg" src="https://hdqwalls.com/download/paris-france-eiffel-tower-night-m2-1920x1080.jpg" alt="" />
+    </a>
+    <div class="p-5">
+        <a href="#">
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Paris Package</h5>
+        </a>
+        <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Paris Highlights (4 Days – $599)
+Visit the Eiffel Tower, Louvre, and Seine River cruise with guided city tours.
+
+Romance in Paris (5 Days – $749)
+A romantic escape with candlelit dinners, Montmartre walks, and luxury stays.
+
+Art & Culture Tour (6 Days – $849)
+Dive into museums, cathedrals, and Parisian history with expert guides.</p>
+        <a href="#" class="inline-flex items-center px-3 py-2 text-sm font-medium text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
+            Book Now
+             <svg class="rtl:rotate-180 w-3.5 h-3.5 ms-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
+                <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M1 5h12m0 0L9 1m4 4L9 9"/>
+            </svg>
+        </a>
+    </div>
+</div>
+</div>
+      <!-- gallery -->
+        <section>
+            <h1 class="text-4xl font-extrabold text-blue-80 text-center my-15">Gallery</h1>
+        </section>
+        
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mx-10">
+    <div class="grid gap-4">
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://a.cdn-hotels.com/gdcs/production143/d1112/c4fedab1-4041-4db5-9245-97439472cf2c.jpg" alt="">
+        </div>
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://tse2.mm.bing.net/th/id/OIP.HsnsjeHqgc9SZwz5_hzGOAHaD8?pid=Api&P=0&h=180" alt="">
+        </div>
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://media.tacdn.com/media/attractions-splice-spp-674x446/0f/9b/50/1c.jpg" alt="">
+        </div>
+    </div>
+    <div class="grid gap-4">
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://www.ultimate.travel/wp-content/uploads/2019/06/UltimateOz-blog-1.jpg" alt="">
+        </div>
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://i.pinimg.com/originals/ca/ab/f8/caabf820ac0474503bff2e196342ba77.jpg" alt="">
+        </div>
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://tse1.mm.bing.net/th/id/OIP.klDqoSosXdmoZ4cd0cyHzAHaDA?pid=Api&P=0&h=180" alt="">
+        </div>
+    </div>
+    <div class="grid gap-4">
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://tse4.mm.bing.net/th/id/OIP.4XKNeYvoUIVh6pFZOrnmEQHaEK?pid=Api&P=0&h=180" alt="">
+        </div>
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://www.ultimate.travel/wp-content/uploads/2019/10/Ultimate-East-Coast-Australia-Group-Tour-Blog.jpg" alt="">
+        </div>
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://cdn.tourradar.com/s3/tour/1536x1552/239360_647076e7ef877.jpg" alt="">
+        </div>
+    </div>
+    <div class="grid gap-4">
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://www.trutravels.com/indonesia-images-itinerary/rice-terraces-bali-group-shot.jpg?w1200;h899;" alt="">
+        </div>
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://tse3.mm.bing.net/th/id/OIP.C0JbDNR3UYfbUgDjiAFl3gHaCV?pid=Api&P=0&h=180" alt="">
+        </div>
+        <div>
+            <img class="h-auto max-w-full rounded-lg" src="https://travel-buddies.com/wp-content/uploads/2024/07/1_quick-access-the-bali-instagram-small-group-tour.jpg" alt="">
+        </div>
+    </div>
+</div>
+      <!-- testimonials -->
+       <section class="bg-gray-50 py-12">
+  <div class="max-w-6xl mx-auto px-4">
+    <!-- Heading -->
+    <h2 class="text-3xl font-extrabold text-center text-gray-800 mb-10">What Our Travelers Say</h2>
+
+    <!-- Carousel Container -->
+    <div class="relative">
+      <div class="overflow-hidden">
+        <div class="flex space-x-6 animate-scroll">
+          <!-- Testimonial Card -->
+          <div class="bg-white shadow-lg rounded-2xl p-6 max-w-sm flex-shrink-0">
+            <p class="text-gray-600 mb-4">"Bali was a dream come true! The beaches, temples, and food were incredible. The package was well-planned and made our trip stress-free."</p>
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-sky-500 flex items-center justify-center text-white font-bold">SM</div>
+              <div class="ml-3">
+                <p class="font-semibold text-gray-800">Sarah M.</p>
+                <p class="text-sm text-gray-500">USA</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial Card -->
+          <div class="bg-white shadow-lg rounded-2xl p-6 max-w-sm flex-shrink-0">
+            <p class="text-gray-600 mb-4">"Our Switzerland trip was magical. The scenic train rides and alpine views were breathtaking. Everything was perfectly organized."</p>
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-green-500 flex items-center justify-center text-white font-bold">AP</div>
+              <div class="ml-3">
+                <p class="font-semibold text-gray-800">Arjun P.</p>
+                <p class="text-sm text-gray-500">India</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial Card -->
+          <div class="bg-white shadow-lg rounded-2xl p-6 max-w-sm flex-shrink-0">
+            <p class="text-gray-600 mb-4">"Paris felt like a fairytale. From the Eiffel Tower to little cafés, every detail was beautiful. Highly recommend this experience!"</p>
+            <div class="flex items-center">
+              <div class="w-12 h-12 rounded-full bg-pink-500 flex items-center justify-center text-white font-bold">ER</div>
+              <div class="ml-3">
+                <p class="font-semibold text-gray-800">Emily R.</p>
+                <p class="text-sm text-gray-500">UK</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Add more testimonials here -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- tip -->
+ <section class="bg-white py-16">
+  <div class="max-w-6xl mx-auto px-6">
+    <!-- Heading -->
+    <h2 class="text-3xl font-extrabold text-center text-gray-800 mb-12">Travel Tips</h2>
+
+    <!-- Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Tip Card -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <!-- Icon -->
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-sky-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3-1.343 3-3S13.657 2 12 2 9 3.343 9 5s1.343 3 3 3zM6 22h12M9 16h6" />
+          </svg>
+          <h3 class="ml-3 text-lg font-semibold text-gray-700">Best Time to Visit</h3>
+        </div>
+        <p class="text-gray-600">Travel during spring or autumn for fewer crowds, pleasant weather, and better prices.</p>
+      </div>
+
+      <!-- Tip Card -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-yellow-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v1m0 14v1m8.485-8.485l-.707.707M4.222 4.222l.707.707m12.728 12.728l.707.707M4.222 19.778l.707-.707M20 12h1M3 12H2" />
+          </svg>
+          <h3 class="ml-3 text-lg font-semibold text-gray-700">Pack Smart</h3>
+        </div>
+        <p class="text-gray-600">Carry essentials like sunscreen, adapters, and light clothing depending on your destination.</p>
+      </div>
+
+      <!-- Tip Card -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h2l.4 2M7 13h10l4-8H5.4M7 13l-1.5 6h13L17 13M7 13l.4-2M17 13l.6-2M6 19a1 1 0 102 0 1 1 0 00-2 0zm10 0a1 1 0 102 0 1 1 0 00-2 0z" />
+          </svg>
+          <h3 class="ml-3 text-lg font-semibold text-gray-700">Currency & Payments</h3>
+        </div>
+        <p class="text-gray-600">Keep local currency handy, as small shops and markets may not accept cards.</p>
+      </div>
+
+      <!-- Tip Card -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-purple-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 7v-7m0 0L3 9m9 5l9 5" />
+          </svg>
+          <h3 class="ml-3 text-lg font-semibold text-gray-700">Stay Connected</h3>
+        </div>
+        <p class="text-gray-600">Get a local SIM card or portable Wi-Fi to stay online while exploring new destinations.</p>
+      </div>
+
+      <!-- Tip Card -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-6h6v6m2 4H7a2 2 0 01-2-2V7a2 2 0 012-2h4l2-2h6a2 2 0 012 2v12a2 2 0 01-2 2z" />
+          </svg>
+          <h3 class="ml-3 text-lg font-semibold text-gray-700">Respect Local Culture</h3>
+        </div>
+        <p class="text-gray-600">Learn basic greetings, follow customs, and dress appropriately at cultural sites.</p>
+      </div>
+
+      <!-- Tip Card -->
+      <div class="bg-gray-50 p-6 rounded-2xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-teal-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17l-2 2m0-8h10M5 10h14M12 14v7m-7-7v7m14-7v7" />
+          </svg>
+          <h3 class="ml-3 text-lg font-semibold text-gray-700">Health & Safety</h3>
+        </div>
+        <p class="text-gray-600">Drink bottled water, carry basic medicines, and keep copies of important documents.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- contact -->
+ <section class="bg-sky-50 py-16">
+  <div class="max-w-6xl mx-auto px-6 lg:px-12 grid md:grid-cols-2 gap-12">
+    
+    <!-- Left Content -->
+    <div>
+      <h2 class="text-3xl font-bold text-gray-800 mb-4">Get in Touch</h2>
+      <p class="text-gray-600 mb-6">
+        Have questions, need travel advice, or want to book your next adventure?  
+        We’re here to help you every step of the way. Reach out and let’s make your dream trip a reality!
+      </p>
+      
+      <ul class="space-y-3 text-gray-700">
+        <li>📍 <strong>Address:</strong> 123 Explorer Street, Wanderlust City, World</li>
+        <li>📧 <strong>Email:</strong> info@voyagevista.com</li>
+        <li>📞 <strong>Phone:</strong> +1 (555) 123-4567</li>
+        <li>⏰ <strong>Hours:</strong> Mon – Sat: 9:00 AM – 7:00 PM</li>
+      </ul>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="bg-white p-8 rounded-2xl shadow-lg">
+      <form action="#" method="POST" class="space-y-5">
+        <input type="text" placeholder="Your Name" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-sky-400" required>
+        <input type="email" placeholder="Your Email" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-sky-400" required>
+        <textarea rows="5" placeholder="Your Message" class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-sky-400" required></textarea>
+        <button type="submit" class="w-full bg-sky-500 text-white font-semibold py-3 rounded-lg hover:bg-sky-600 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+
+    <!-- footer -->
+      <footer class="bg-gray-900 text-gray-300 py-12">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+    
+    <!-- Brand -->
+    <div>
+      <h2 class="text-2xl font-bold text-white mb-4">VoyageVista</h2>
+      <p class="text-gray-400">
+        Your trusted companion for unforgettable journeys. Explore the world, one destination at a time.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="#" class="hover:text-sky-400">Home</a></li>
+        <li><a href="#" class="hover:text-sky-400">Destinations</a></li>
+        <li><a href="#" class="hover:text-sky-400">Packages</a></li>
+        <li><a href="#" class="hover:text-sky-400">Travel Tips</a></li>
+        <li><a href="#" class="hover:text-sky-400">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Contact</h3>
+      <ul class="space-y-2 text-gray-400">
+        <li>📍 Wanderlust City, World</li>
+        <li>📧 info@voyagevista.com</li>
+        <li>📞 +1 (555) 123-4567</li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-4">Follow Us</h3>
+      <div class="flex space-x-4 text-gray-400">
+        <a href="#" class="hover:text-sky-400">👍</a>
+        <a href="#" class="hover:text-sky-400">📸</a>
+        <a href="#" class="hover:text-sky-400">🐦</a>
+        <a href="#" class="hover:text-sky-400">🎥</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Line -->
+  <div class="mt-10 border-t border-gray-700 pt-6 text-center text-gray-500 text-sm">
+    © 2025 VoyageVista. All rights reserved.
+  </div>
+</footer>
+
+
+</body>
+</html>
